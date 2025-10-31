@@ -1,0 +1,7 @@
+{
+    "name": "API Inventario",
+    "version": "1.0.0",
+    "description": "API REST del sistema de inventario para la prueba técnica (NodeJS + Sequelize).",
+    "title": "Documentación API Inventario",
+    "url": "http://localhost:3000"
+}
